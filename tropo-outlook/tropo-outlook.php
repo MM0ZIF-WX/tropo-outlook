@@ -17,9 +17,9 @@ define('TROPO_OUTLOOK_VERSION', '1.0.4');
  * GitHub repository that holds the plugin source. Releases created here are
  * used for auto-updates. Replace the placeholder with your real repo.
  *
- * Example: 'mm0zif/tropo-outlook'
+ * Example: 'MM0ZIF-WX/tropo-outlook'
  */
-define('TROPO_OUTLOOK_GITHUB_REPO', 'YOUR_GITHUB_USERNAME/tropo-outlook');
+define('TROPO_OUTLOOK_GITHUB_REPO', 'MM0ZIF-WX/tropo-outlook');
 
 require_once plugin_dir_path(__FILE__) . 'includes/class-tropo-outlook-updater.php';
 
@@ -77,6 +77,9 @@ function tropo_outlook_render($atts) {
         </p>
         <div class="tropo-path-out" aria-live="polite"></div>
         <p class="tropo-outlook-note">Open-Meteo pressure-level model; radio refractivity per ITU-R P.453. Thin ducts and evaporation ducts over the sea are not resolved. A guide to when to listen, not a promise of an opening.</p>
+        <p class="tropo-outlook-credit" style="font-size:0.8em;margin-top:1em;border-top:1px solid #ddd;padding-top:0.5em;">
+            <a href="https://github.com/MM0ZIF-WX/tropo-outlook" target="_blank">Tropo-Outlook</a> developed by <a href="https://mm0zif.radio" target="_blank">MM0ZIF</a> for Wordpress.
+        </p>
     </div>
     <?php
     return ob_get_clean();
