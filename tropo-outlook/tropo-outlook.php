@@ -78,7 +78,7 @@ function tropo_outlook_render($atts) {
         <div class="tropo-path-out" aria-live="polite"></div>
         <p class="tropo-outlook-note">Open-Meteo pressure-level model; radio refractivity per ITU-R P.453. Thin ducts and evaporation ducts over the sea are not resolved. A guide to when to listen, not a promise of an opening.</p>
         <p class="tropo-outlook-credit" style="font-size:0.8em;margin-top:1em;border-top:1px solid #ddd;padding-top:0.5em;">
-            <a href="https://github.com/MM0ZIF-WX/tropo-outlook" target="_blank">Tropo-Outlook</a> developed by <a href="https://mm0zif.radio" target="_blank">MM0ZIF</a> for Wordpress.
+            <a href="https://github.com/MM0ZIF-WX/tropo-outlook" target="_blank">Tropo-Outlook</a> developed by <a href="https://mm0zif.radio" target="_blank">MM0ZIF</a> for WordPress.
         </p>
     </div>
     <?php
